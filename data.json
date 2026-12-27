@@ -594,6 +594,20 @@
    "exercise": "Light mobility, standing session",
    "reps": null,
    "sets": null
+  },
+  {
+   "date": "2026-12-26",
+   "hours": 0.88,
+   "exercise": "Light mobility, standing session",
+   "reps": null,
+   "sets": null
+  },
+  {
+   "date": "2026-12-27",
+   "hours": 2,
+   "exercise": "Light mobility, standing session",
+   "reps": null,
+   "sets": null
   }
  ],
  "weigh": [
@@ -619,5 +633,5 @@
   }
  ],
  "goal": 75,
- "synced": "2026-11-19T08:24:09+00:00"
+ "synced": "2026-12-27T04:45:24+00:00"
 }
