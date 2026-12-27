@@ -604,7 +604,7 @@
   },
   {
    "date": "2026-12-27",
-   "hours": 2,
+   "hours": 1.33,
    "exercise": "Light mobility, standing session",
    "reps": null,
    "sets": null
@@ -633,5 +633,5 @@
   }
  ],
  "goal": 75,
- "synced": "2026-12-27T04:45:24+00:00"
+ "synced": "2026-12-27T04:50:25+00:00"
 }
