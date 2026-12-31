@@ -643,6 +643,13 @@
    "exercise": "Standing desk session, no exercise logged",
    "reps": null,
    "sets": null
+  },
+  {
+   "date": "2026-12-31",
+   "hours": 0.88,
+   "exercise": "Kettlebell hold, 10 kg, about 20 min with light movements",
+   "reps": null,
+   "sets": null
   }
  ],
  "weigh": [
@@ -677,8 +684,12 @@
   {
    "date": "2026-12-30",
    "kg": 91.25
+  },
+  {
+   "date": "2026-12-31",
+   "kg": 92.4
   }
  ],
  "goal": 75,
- "synced": "2026-12-30T05:20:56+00:00"
+ "synced": "2026-12-31T05:42:40+00:00"
 }
