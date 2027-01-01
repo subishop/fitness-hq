@@ -650,6 +650,20 @@
    "exercise": "Kettlebell hold, 10 kg, about 20 min with light movements",
    "reps": null,
    "sets": null
+  },
+  {
+   "date": "2027-01-01",
+   "hours": 1,
+   "exercise": "Kettlebell hold with light movements",
+   "reps": null,
+   "sets": null
+  },
+  {
+   "date": "2027-01-01",
+   "hours": null,
+   "exercise": "Light mobility, knees and ankles",
+   "reps": null,
+   "sets": null
   }
  ],
  "weigh": [
@@ -688,8 +702,12 @@
   {
    "date": "2026-12-31",
    "kg": 92.4
+  },
+  {
+   "date": "2027-01-01",
+   "kg": 91.55
   }
  ],
  "goal": 75,
- "synced": "2026-12-31T05:42:40+00:00"
+ "synced": "2027-01-01T06:48:14+00:00"
 }
