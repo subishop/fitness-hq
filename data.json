@@ -664,6 +664,13 @@
    "exercise": "Light mobility, knees and ankles",
    "reps": null,
    "sets": null
+  },
+  {
+   "date": "2027-01-02",
+   "hours": 1,
+   "exercise": "Light mobility, standing session",
+   "reps": null,
+   "sets": null
   }
  ],
  "weigh": [
@@ -713,5 +720,5 @@
   }
  ],
  "goal": 75,
- "synced": "2027-01-02T04:17:53+00:00"
+ "synced": "2027-01-02T04:39:43+00:00"
 }
